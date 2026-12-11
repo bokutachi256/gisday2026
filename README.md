@@ -5,6 +5,13 @@
 * 2026年12月12日 東京都立大学 南大沢キャンパス
 
 * github repository: [www.github.com/bokutachi256/gisday2026](https://www.github.com/bokutachi256/gisday2026)
+* 参考になるページ
+  * [国土数値情報ダウンロードサイト](https://nlftp.mlit.go.jp/ksj/)
+    * [道路](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N13-2024.html)
+    * [道の駅](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P35.html)
+    * [鉄道時系列（2025年）](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N05-2025.html)
+    * [市区町村役場](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P34.html)
+    * [洪水浸水想定区域データ（1 次メッシュ単位）](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31b-2025.html)
 
 # 目次
 
