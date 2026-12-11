@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","crs":{"type":"name","properties":{"name":"EPSG:6677"}},"features":[{"type":"Feature","id":1,"geometry":{"type":"Point","coordinates":[69595.867399999872,64134.592299999669]},"properties":{"OBJECTID":1}}]}
